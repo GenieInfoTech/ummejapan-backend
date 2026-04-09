@@ -1,0 +1,49 @@
+[06-Apr-2026 15:14:59 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
+[06-Apr-2026 15:15:01 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
+[06-Apr-2026 15:15:12 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
+[06-Apr-2026 15:15:40 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
+[06-Apr-2026 15:16:41 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
+[06-Apr-2026 15:16:43 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
+[06-Apr-2026 15:16:50 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/genieinfo/rental.ummejapan.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/genieinfo/rental.ummejapan.com/vendor/autoload.php(22): ComposerAutoloaderInit4d770ee905bc70668f57fcfa6bd2e25b::getLoader()
+#2 /home/genieinfo/rental.ummejapan.com/public/index.php(14): require('/home/genieinfo...')
+#3 {main}
+  thrown in /home/genieinfo/rental.ummejapan.com/vendor/composer/platform_check.php on line 26
